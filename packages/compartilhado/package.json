@@ -1,0 +1,8 @@
+{
+  "name": "@gestao/compartilhado",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tipos e regras usados tanto pelo site quanto pelo futuro app de celular.",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
