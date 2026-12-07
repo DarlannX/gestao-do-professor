@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/*
+ * CORES E ESTILOS DO SISTEMA (design tokens)
+ * Quando as telas do Figma ficarem prontas, troque os valores aqui
+ * e o sistema inteiro muda junto.
+ */
+@theme {
+  --color-fundo: #f7f5f0;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2937;
+  --color-texto-suave: #6b7280;
+  --color-borda: #e5e1d8;
+  --color-primaria: #3b6e5a;
+  --color-primaria-escura: #2c5444;
+  --color-primaria-clara: #e3efe9;
+  --color-perigo: #b42318;
+  --color-perigo-clara: #fdecea;
+  --color-sucesso: #1f7a4d;
+
+  --radius-cartao: 12px;
+  --radius-controle: 8px;
+
+  --font-sans: var(--font-principal), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-fundo);
+  color: var(--color-texto);
+  font-family: var(--font-sans);
+}
